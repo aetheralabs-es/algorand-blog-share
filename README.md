@@ -45,7 +45,7 @@ It only works when the title and text can be read from Algorand itself.
 
 ## Try it
 
-Serve this folder with any static web server and open `index.html`.
+Open **[the test page](https://aetheralabs-es.github.io/algorand-blog-share/)** and paste the link to a post. To run your own copy, serve this folder with any static web server.
 
 - `node test/test.mjs`: offline tests. Needs Node 22 or later.
 - `node test/live.mjs`: reads real MainNet posts.

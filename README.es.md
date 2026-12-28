@@ -45,7 +45,7 @@ Solo funciona si el título y el texto se pueden leer en la propia Algorand.
 
 ## Pruébalo
 
-Sirve esta carpeta con cualquier servidor web estático y abre `index.html`.
+Abre **[la página de prueba](https://aetheralabs-es.github.io/algorand-blog-share/?lang=es)** y pega el enlace de una entrada. Para usar tu propia copia, sirve esta carpeta con cualquier servidor web estático.
 
 - `node test/test.mjs`: pruebas sin conexión. Necesita Node 22 o posterior.
 - `node test/live.mjs`: lee entradas reales de MainNet.
