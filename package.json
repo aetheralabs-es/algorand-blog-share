@@ -1,0 +1,1 @@
+{ "name": "algorand-blog-share", "private": true, "type": "module", "license": "MIT", "scripts": { "test": "node test/test.mjs", "live": "node test/live.mjs" } }
