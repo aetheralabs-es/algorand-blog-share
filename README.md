@@ -38,6 +38,11 @@ Text comes from the blockchain, where anyone can write. Show it with `textConten
 | Blog | Notes start with |
 |---|---|
 | [1024blog](https://www.1024blog.com) | `blog:j` |
+| [AlgoBlog](https://github.com/mitchhall16/algoblog) | `{"app":"ALGOBLOG"` |
+| [Blocknote](https://github.com/Livaa/Blocknote) | `{"version":0.`, public texts only. The card shows the title |
+| [AgorHash](https://github.com/bafio89/agorhash) | Transfers of its token to its account |
+
+The last three have no web page for each post, so their cards link to the transaction in an explorer. You can also paste the link to a transaction from Allo, Lora or Pera Explorer.
 
 To add yours, open an issue or a pull request with a new entry in `FORMATS`, in [blog-share.js](blog-share.js). It needs the note prefix, how to read the title and text, and the address where people read the post. Links are always built from that address, never taken from the note, so a post cannot send readers to another site.
 

@@ -38,6 +38,11 @@ El texto viene de la cadena, donde puede escribir cualquiera. Muéstralo con `te
 | Blog | Sus notas empiezan por |
 |---|---|
 | [1024blog](https://www.1024blog.com) | `blog:j` |
+| [AlgoBlog](https://github.com/mitchhall16/algoblog) | `{"app":"ALGOBLOG"` |
+| [Blocknote](https://github.com/Livaa/Blocknote) | `{"version":0.`, solo textos públicos. La tarjeta muestra el título |
+| [AgorHash](https://github.com/bafio89/agorhash) | Envíos de su token a su cuenta |
+
+Los tres últimos no tienen una página web para cada entrada, así que su tarjeta enlaza a la transacción en un explorador. También puedes pegar el enlace a una transacción de Allo, Lora o Pera Explorer.
 
 Para añadir el tuyo, abre una incidencia o una propuesta de cambio con una entrada nueva en `FORMATS`, en [blog-share.js](blog-share.js). Hace falta el prefijo de las notas, cómo leer el título y el texto, y la dirección donde se lee la entrada. Los enlaces se construyen siempre con esa dirección, nunca se toman de la nota, para que una entrada no pueda llevar a otro sitio.
 

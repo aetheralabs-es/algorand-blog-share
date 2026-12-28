@@ -1,14 +1,17 @@
 export interface BlogFormat {
   id: string
   name: string
-  prefix: string
+  prefix?: string
+  where?: string
+  match?(transaction: Record<string, unknown>): boolean
+  latest?: false | ((transaction: Record<string, unknown>, ask: (address: string, prefix: string) => Promise<Record<string, unknown>[]>) => Promise<string | null>)
   parse(text: string): { slug: string; title: string; body: string; deleted: boolean } | null
-  url(wallet: string, slug: string): string
+  url(wallet: string, slug: string, tx: string): string
   from?(url: URL): { wallet: string; slug: string } | null
 }
 interface Known { tx: string; latest: string; author: string; site: string; format: string; slug: string }
 export type BlogPost =
-  | ({ status: 'ok'; title: string; excerpt: string; time: number; edited: boolean; url: string } & Known)
+  | ({ status: 'ok'; title: string; excerpt: string; time: number; edited: boolean; url: string; where: string } & Known)
   | ({ status: 'removed' } & Known)
   | { status: 'unknown'; tx: string }
 export interface Options { indexer?: string; fetch?: typeof fetch; formats?: BlogFormat[] }
